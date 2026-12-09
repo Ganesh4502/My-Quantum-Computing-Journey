@@ -1,0 +1,53 @@
+1. Create 1 qubit and apply on gate. Predict what you will measure....
+
+2. Turn a qubit that starts at 0 into a certain 1.
+   - Declare 1 qubit q and classical bit 1 c.
+   - x on q[0]; flips 0 ----> 1.
+   - measure all qubits. c = measure q
+   - Read Probabilities, state vector and Q - sphere.
+
+3. Apply Z gate to |0>. Does the measurement change ?
+
+4. Prepare |1> and then apply z. what happens to the probabilities.
+
+5. Build a fair quantum coin : with 50% '0' and 50% '1'.
+
+6. Apply Y to |0>. how it is different from x.
+
+7. Apply H twice. predict the result and explain why.
+
+8. Show that z can change the result when it sits between two gates.
+
+9. Put S b.w two H gates. what probabilities do you expect..
+
+10. put T between two h gates. tell why are the probabilities not 50/50 ?
+
+11. Make a qubit that gives 0 with 75% 1 with 25 % .
+
+12. Create an equal blend using a rotation instead of h.
+
+13. flip a qubit using a rotation gate.
+
+14. Apply RX(pi/2) to |0>. what do you measur and what changes in the state.
+
+15. Apply rz to |0>. show that the probabilities do not change.
+
+16. Make two independent fair coins....
+
+17. Set Control to 1 and apply CNOT. what is the target.
+
+18. Apply CNOT with the control left at 0. what is the target.
+
+19. Move the 1 from qubit 0 to qubit 1.
+
+20. Apply CZ to |11>. Is the phase visible in the probabilities... ? 
+
+21. Create the BELL State (|00> + |11>) / sqrt2.
+
+22. Create the BELL State (|00> - |11>) / sqrt2.
+
+23. Create a bell pair and then Un-entangle it back to exact state |00>.
+
+24. Entangle 3 qubits so they are all 0 or all 1.
+
+25. Uniform superposition of 3 qubits.
