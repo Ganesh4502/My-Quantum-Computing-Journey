@@ -1,0 +1,20 @@
+1. Create a quantum state with only the first and third qubits in superposition.
+2. Create a 3-qubit state using X and H gates.
+3. Create an entangled pair between the first and second qubits.
+4. Create an entangled pair between the first and third qubits.
+5. Create an entangled pair between the second and third qubits.
+6. Create a three-qubit state using two CNOT gates.
+7. Apply a controlled operation when the first two qubits are 1.
+8. Exchange the first and third qubit states.
+9. Create superposition and apply a phase flip to the second qubit.
+10. Create a state using a controlled-Z gate.
+11. Apply an S gate between two Hadamard gates.
+12. Apply a T gate between two Hadamard gates.
+13. Apply a Y gate to the middle qubit after creating superposition.
+14. Create a superposition and apply a Toffoli gate.
+15. Apply a Fredkin gate to exchange two qubits conditionally.
+16. Create a GHZ state and change its phase using S gate.
+17. Apply a double-controlled operation to create a specific state.
+18. Create a superposition and reverse it using Hadamard gates.
+19. Create an entangled state and apply a controlled-Z operation.
+20. Create an entangled state and reverse all operations.
